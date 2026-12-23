@@ -199,9 +199,11 @@ const Header = () => {
   return (
     <>
       <div className="scroll-container">
-        <marquee>
-          Free shipping. Easy Exchange Available. 500/- Advance Required For Confirmation
-        </marquee>
+       
+<div className="scrolling-banner">
+  <span>Your banner text here</span>
+</div>
+
       </div>
 
       <div className="header-container">

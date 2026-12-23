@@ -424,7 +424,7 @@ import {
 
 const Shop = () => {
   const [products, setProducts] = useState([]);
-  const [likedItems, setLikedItems] = useState(() => getLikedProducts());
+  const [ setLikedItems] = useState(() => getLikedProducts());
 
   const [searchParams] = useSearchParams();
   const navigate = useNavigate();
