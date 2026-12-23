@@ -1,0 +1,133 @@
+/* .header-container{
+    width:100%;
+    background-color: black;
+ height: 70px   ;
+ display:flex;
+ justify-content: space-around;
+ color: white;
+ align-items: center;
+ padding: 0 5px;
+ margin-bottom: 2%;
+
+}
+.menu{
+    display: flex;
+    gap:20%;
+    color: white;
+}
+.icons{
+    display: flex;
+    align-items: center;
+    gap:20%;
+    color: white;
+    font-size: 20px;
+}
+.logo{
+  letter-spacing:10% ;
+}
+.scroll-container{background-color: chocolate;
+    height: 50px;
+    display: flex;
+    background-color: aliceblue;
+    align-items: center;
+    font-size: 15px;
+     
+    
+} */
+
+
+.scroll-container {
+  background: #faf9f9;
+  color: rgb(17, 2, 2);
+  padding: 8px;
+  font-size: 13px;
+}
+
+.header-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 5%;
+  background: #040404;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.menu {
+  display: flex;
+  gap: 25px;
+}
+
+.menu a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.menu a:hover {
+  color: #c4b5fd;
+}
+
+.icons {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.icons button {
+  background: transparent;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.icons button:hover {
+  color: #c4b5fd;
+}
+
+.add-product {
+  color: white;
+  text-decoration: none;
+  font-size: 25px;
+  font-weight: bold;
+}
+
+.search-box {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  padding: 15px;
+  background: #eee;
+}
+
+.search-box input {
+  width: 300px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.search-box button {
+  background: #d92828;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+@media (max-width: 650px) {
+  .header-container {
+    justify-content: center;
+  }
+
+  .menu {
+    gap: 15px;
+  }
+
+  .icons {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
